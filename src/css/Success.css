@@ -1,0 +1,72 @@
+.success-page{
+  width:100%;
+  min-height:100vh;
+  background:#000;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.success-card{
+  width:100%;
+  max-width:500px;
+  background:#111;
+  border:1px solid #222;
+  border-radius:20px;
+  padding:40px;
+  text-align:center;
+  color:#fff;
+}
+
+.success-icon{
+  font-size:80px;
+  margin-bottom:20px;
+}
+
+.success-card h2{
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+.success-card p{
+  color:#aaa;
+  line-height:1.8;
+}
+
+.order-details{
+  margin:25px 0;
+  padding:20px;
+  background:#000;
+  border:1px solid #222;
+  border-radius:15px;
+}
+
+.order-details p{
+  margin-bottom:12px;
+}
+
+.continue-btn{
+  display:inline-block;
+  padding:14px 25px;
+  background:#fff;
+  color:#000;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  margin-top:10px;
+}
+
+@media(max-width:768px){
+  .success-card{
+    padding:25px;
+  }
+
+  .success-card h2{
+    font-size:24px;
+  }
+
+  .success-icon{
+    font-size:60px;
+  }
+}
